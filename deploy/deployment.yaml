@@ -17,6 +17,7 @@ spec:
       containers:
       - name: accounts
         image: us.icr.io/sn-labs-saidovo117/accounts:1
+        imagePullPolicy: Always
         ports:
         - containerPort: 8080
           protocol: TCP
